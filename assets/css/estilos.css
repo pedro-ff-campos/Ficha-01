@@ -1,0 +1,87 @@
+/* * é um seletor universal, ou seja, aplica-se a todos os elementos HTML da página */
+* {
+    margin: 0; /* Remove todas as margens padrão */
+    padding: 0; /* Remove os preenchimentos internos padrão */
+    box-sizing: border-box; /* Garante que a largura e altura dos elementos incluam a borda */
+    font-family: Arial, Helvetica, sans-serif; /* Define a fonte do texto da página */
+}
+
+.bng-navbar {
+    background-color: #343a40; /* Cor de fundo da barra de navegação */
+    padding: 10px 20px; /* Espaçamento interno da barra de navegação */
+    display: flex; /* Usa flexbox para layout */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    justify-content: space-between; /* Distribui os itens com espaço entre eles */
+}
+.bng-navbar div {
+    display: flex; /* Usa flexbox para layout */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+}
+.bng-navbar img {
+    height: 50px; /* Define a altura da imagem do logo */
+    margin-right: 10px; /* Espaçamento à direita da imagem */
+}
+.bng-navbar h3 {
+    font-size: 1.5em; /* Define o tamanho da fonte do nome da empresa */
+    color: #dddddd; /* Cor do texto do nome da empresa */
+}
+
+.container-navegacao {
+    text-align: center; /* Centraliza o texto dos links de navegação */
+    padding: 20px; /* Espaçamento interno para os links de navegação */
+}
+.container-navegacao a {
+    font-size: 1.5em; /* Define o tamanho da fonte dos links de navegação */
+    margin: 0px 50px; /* Espaçamento horizontal entre os links de navegação */
+    text-decoration: none; /* Remove o sublinhado dos links */
+    color: #dddddd; /* Cor do texto dos links de navegação */
+}
+.container-navegacao a:hover {
+    color: #ffffff; /* Cor do texto dos links de navegação ao passar o mouse */
+}
+
+.nav-cliente a {
+    color: #dddddd; /* Cor do texto do link da área cliente */
+    text-decoration: none; /* Remove o sublinhado do link da área cliente */
+    font-size: 1.5em; /* Define o tamanho da fonte do link da área cliente */
+    padding: 10px; /* Espaçamento interno do link da área cliente */
+    border-radius: 5px; /* Arredonda os cantos do link da área cliente */
+    transition: background 0.3s; /* Adiciona uma transição suave para o fundo do link da área cliente */
+}
+.nav-cliente a:hover {
+    background-color: #0056b3; /* Cor de fundo do link da área cliente ao passar o mouse */
+}
+
+.footer-container {
+    display: flex; /* Usa flexbox para layout */
+    background-color: #343a40; /* Cor de fundo do rodapé */
+    color: white; /* Cor do texto do rodapé */
+    padding: 40px 20px; /* Espaçamento interno do rodapé */
+    flex-wrap: wrap; /* Permite que os itens do rodapé quebrem para a próxima linha em telas menores */
+}
+.footer-section {
+    flex: 1; /* Cada seção do rodapé ocupa o mesmo espaço */
+    min-width: 250px; /* Define uma largura mínima para cada seção do rodapé */
+    padding: 10px; /* Espaçamento interno para cada seção do rodapé */
+    text-align: center; /* Centraliza o texto de cada seção do rodapé */
+}
+.footer-section strong {
+    font-size: 1.2rem; /* Define o tamanho da fonte dos títulos das seções do rodapé */
+    display: block; /* Exibe os títulos das seções do rodapé em uma nova linha */
+    margin-bottom: 10px; /* Espaçamento abaixo dos títulos das seções do rodapé */
+    color: #f8f9fa; /* Cor do texto dos títulos das seções do rodapé */
+}
+.footer-section p {
+    font-size: 1rem; /* Define o tamanho da fonte dos parágrafos do rodapé */
+    color: #d6d6d6; /* Cor do texto dos parágrafos do rodapé */
+}
+
+/* Texto Genérico */
+.container-texto-generico {
+    display: flex; /* Usa flexbox para layout */
+    justify-content: center; /* Centraliza os artigos horizontalmente */
+    flex-wrap: wrap; /* Permite que os artigos quebrem para a próxima linha em telas menores */
+    gap: 20px; /* Espaçamento entre os artigos */
+    padding: 40px; /* Espaçamento interno do container de texto genérico */
+    text-align: center; /* Centraliza o texto dentro dos artigos */
+}
